@@ -36,6 +36,7 @@ jobs:
       - name: Render site
         run: |
           raco pollen render
+          raco pollen render index.html.pm
           mkdir -p _site
           cp index.html styles.css index.js capitulo-*.html _site/
           touch _site/.nojekyll
