@@ -120,6 +120,19 @@ etapa; la interacción está en `index.js`.
 Dentro de cada capítulo, la plantilla ofrece regreso al índice y navegación al capítulo
 anterior o siguiente, ordenados en `index.ptree`.
 
+### Publicar en GitHub Pages
+
+El HTML final es generado por Pollen y no se guarda en Git. Para publicar el sitio:
+
+1. En GitHub, abre **Settings → Pages** y elige **GitHub Actions** como origen de
+   publicación.
+2. Sube los cambios a la rama `main`. El flujo `.github/workflows/pages.yml` instalará
+   Pollen, generará las páginas y las publicará automáticamente.
+3. Consulta el enlace del sitio en **Settings → Pages** o en el resumen del flujo.
+
+La página del repositorio (`github.com/adrianvibancode/Historia-de-vida`) muestra el
+`README`; el sitio publicado está en `https://adrianvibancode.github.io/Historia-de-vida/`.
+
 ### Por qué Pollen para este proyecto
 
 La autobiografía ya tiene una estructura real: capítulos por año, eventos, personas y
