@@ -15,7 +15,7 @@ nacimiento el 16 de mayo de 1997.
 |---|---|---|---|
 | 1997 | 0 | Nace el 16 de mayo en Pachuca, Hidalgo, en casa de una amiga (callejón Terreros 103), en plena fiesta por el cumpleaños 24 de su madre. Parto sin asistencia médica; la ambulancia llega tarde; su madre queda hospitalizada por complicaciones. Tamiz neonatal una semana después. | Pachuca, Hgo. |
 | 1997 | 0 | Primeros meses: su madre es costurera; a los 3 meses dice sus primeras palabras ("¡Wapo yo!"); no gatea, se arrastra; camina a los 14 meses con ayuda de una pelota de plástico. Cicatriz en la mano izquierda por la máquina de coser. Su padre (de Guerrero) conoció a su madre en Zacualtipán y se mudó a Pachuca a trabajar en una mina. Paseos en El Cedral, Comercial Mexicana, dulces "borrachitos", bochito amarillo. | Pachuca, Hgo. |
-| 1998 | 1 | Mudanza a Oaxaca, invitados por su abuelo y sus tíos. Su madre está embarazada. Venden ropa; Adrian anuncia "¡Pantalones de niño y niña!". Su padre trabaja como chofer de Pepsi. Corte de cabello "de hongo". | Oaxaca |
+| 1998 | 1 | Mudanza a Oaxaca, invitados por su abuelo y sus tíos. Venden ropa; Adrian anuncia "¡Pantalones de niño y niña!". Su padre trabaja como chofer de Pepsi. Corte de cabello "de hongo". | Oaxaca |
 | 1999 | 2 | Salen de Oaxaca (a su madre no le gustan el clima ni el estilo de vida). "Echan suertes" y el rumbo los lleva a Tampico. Sus tías y su madre están embarazadas. Parte de la familia se establece en la colonia Morelos; un tío busca opciones en Tamos. Adrian, su madre, su padre y su abuelo se asientan en Pánuco, Veracruz. Rentan casa; recolectan mango, chicozapote, naranja, ciruela, guayaba y tamarindo. | Pánuco, Ver. |
 | 2000 | 3 | Traslado a Tamos, Veracruz. Nace su hermana Rosselly. Conoce el kínder Luz María Serra del Romero: asiste meses como oyente y al cumplir 3 años empieza preescolar. Amigos Norma y Ricardo (Ricardo le clava un lápiz en la cabeza). | Tamos, Ver. |
 | 2001 | 4 | Dinámica del hogar: maratones de películas (Volver al Futuro, X-Men, románticas). Temores existenciales y nocturnos: sueños intensos, parálisis de sueño, visiones, miedo a las vacas, a los perros y a la oscuridad. | Tamos |
@@ -25,8 +25,8 @@ nacimiento el 16 de mayo de 1997.
 | 2005 | 8 | Cultos en la palapa (tías Esmeralda y Sami, mixiote; casa junto a la plaza). Su abuelo se hace cristiano. Cultos con la pastora Inés, Nora, Santana, Juan y Juana. Tercer grado de primaria (sin sección propia en el libro). | Tamos |
 | 2006 | 9 | Cuarto grado: maestra San Juana, psicóloga, lo ayuda con la hiperactividad, las emociones y la autoestima. Proceso personal de su padre; empiezan a asistir a una iglesia en Altamira (pastora Inés, pastor Rodrigo; amigos Salvador, Martín, Goyo, Aurora, Elías, Cesia). Tío Tino le enseña el correo electrónico; crea su primera cuenta: adrianvr06@hotmail.com. Viajes en el tráiler con su papá (Rápidos de la Sierra, CDMX, Puebla). Viaje a CDMX el 30 de abril (Día del Niño, Basílica de Guadalupe; se despide de su abuelo materno, última vez que lo vio). Vida rural: perros Tyson (Rottweiler) y Oso, vacas, parcela en Tampico Alto, burra, yegua Catrina, caballo Cantador. Jóvenes "Jesucristo es la respuesta": congreso en Monterrey (estadio de los Sultanes, hotel Reyes Inn; Rojo y Alex Campos). Rancho del abuelo. Anécdotas en el tráiler (Poza Rica; encuentro tenso con policías en CDMX). Casa de la abuela (tíos Tito y Esme, cultos en el segundo piso; árbol de jobo de mamá Teo). | Tamos / CDMX / Monterrey |
 | 2007 | 10 | Inundaciones: dos veces pierden sus pertenencias por el agua; refugio con su tía y en la casa de su abuela; luego se mudan a una casa en zona alta. Quinto grado: oratoria, abanderado (recibe la bandera de sexto). Muere su abuelo paterno Faustino, atropellado por el tren (su tío Tito le da la noticia; su papá dice "Murió papá"). Velorio junto a la plaza. | Tamos |
-| 2008 | 11 | Sexto grado: se unen los grupos A y B, reencuentro con Norma; amigos Javier, Indira, Alexis. Concurso estatal de oratoria (zona 077 de Pueblo Viejo, sede en Papantla; tema "Papantla: historia y grandeza de la cultura Totonaca"; visita a El Tajín; su abuelo Faustino había fallecido poco antes; gana Roxana). Certamen "Niño presidente por un Día": segundo lugar (senador infantil); una pandemia de influenza le impide asistir a la reunión; va a una función de lucha libre invitado por el presidente municipal. Sus padres se casan en una ceremonia de bodas colectivas. Graduación de primaria (trajes rosa, vals, "We Are the Champions", entrega la bandera de sexto a quinto; maestra San Juana). Empieza un curso de computación en el ITCEN (dos años, diplomados en informática). | Tamos / Papantla |
-| 2009 | 12 | Sin sección en el libro. Transición: fin de primaria (mediados de 2009) y curso ITCEN en curso. | — |
+| 2008 | 11 | Sexto grado: se unen los grupos A y B, reencuentro con Norma; amigos Javier, Indira, Alexis. Concurso estatal de oratoria (zona 077 de Pueblo Viejo, sede en Papantla; tema "Papantla: historia y grandeza de la cultura Totonaca"; visita a El Tajín; su abuelo Faustino había fallecido poco antes; gana Roxana). Certamen "Niño presidente por un Día": segundo lugar (senador infantil); una pandemia de influenza le impide asistir a la reunión; va a una función de lucha libre invitado por el presidente municipal. Sus padres se casan en una ceremonia de bodas colectivas. Graduación de primaria (trajes rosa, vals, "We Are the Champions", entrega la bandera de sexto a quinto; maestra San Juana). | Tamos / Papantla |
+| 2009 | 12 | Sin sección en el libro. Transición: fin de primaria (mediados de 2009). Al terminar la primaria empieza un curso de computación en el ITCEN como curso de verano; se extiende mientras va a la secundaria (dos años, diplomados en informática). | — |
 | 2010 | 13 | Inicio de la secundaria: Secundaria General #1 Francisco Nicodemo, turno matutino (Norma e Indira en vespertino). Amigos Karen, Yamil, Miguel; primo Usiel. Su padre como guía: viajes por la República (Puebla, CDMX, Jalisco, San Luis Potosí, Colima, Coahuila, Chihuahua, Tabasco); aprende a manejar tráiler. Aurora, amiga inseparable. Viaje familiar a la península yucateca (Tsuru, zoológicos, Chetumal con tía Jacky). Margarita llega del sur de Veracruz en vacaciones de agosto con su hermana Antonia (voleibol, iglesia; se va tras un mes). | Tamos |
 | 2011 | 14 | Segundo año de secundaria: "el grupo del silencio" (Yamil, Rafael, Nallely, Ángela, Alethia). Refugios: concursos de letras, poesía, rap, internet, lectura; acoso escolar, refugio en la biblioteca. Primer intento de entrar al ejército mexicano (escuela militar; no aceptado por bajo índice de masa corporal). | Tamos |
 | 2012 | 15 | Tercer año: madurez y amistad. Boda del tío Ángel en Mérida (Explorer de tía Marlen; playa, cenotes, manglares). Pre-ENLACE: uno de los puntajes más altos en ciencias. Graduación de secundaria. Fin del sexenio de Calderón: inseguridad; la familia del tío Cuauhtémoc se muda. Quinceañera de Norma (canta "Razones pa' vivir" de Alex Campos con guitarra). Inicio del bachillerato en el CETis No. 109 (compañeros Erasmo, Rafa, Orlando, Karla, Alejandro). Primer noviazgo formal, con Ana. Vende pan para la señora Nayeli en la Minera Autlán (su mamá hornea). | Tamos / Mérida |
@@ -115,23 +115,15 @@ Poza Rica · Papantla · El Tajín · Oviedo (río) · San Luis Potosí (ejido).
 
 ### Orden y estructura
 
-1. **(2005) Cultos en la palapa va después de (2006) Cuarto grado en el índice.** Está fuera de
-   orden cronológico; el capítulo de 2005 debería ir antes del de 2006.
-2. **Años con dos capítulos** (2003, 2008, 2012, 2024): no es un error, es organización temática
-   (dos bloques del mismo año).
+1. **(2005) Cultos en la palapa va después de (2006) Cuarto grado en el índice.** Decisión de Adrian (2026-12-07): el capítulo de 2005 se mueve antes del de 2006. (Nota: en sus apuntes lo recuerda como de 4to grado, ciclo 2006–07; la etiqueta 2005 queda por revisión.)
+2. **Años con dos capítulos** (2003, 2008, 2012, 2024): decisión de Adrian (2026-12-07): se fusionan en un solo capítulo por año, marcados para revisión.
 3. **Años sin sección:** 2009 (solo transición primaria → secundaria), 2018 y 2020. El tercer
    grado de primaria (ciclo 2005–06) tampoco tiene sección propia.
 
 ### Preguntas de fechas (para confirmar con Adrian)
 
-4. **Embarazos de su mamá:** está embarazada en Oaxaca (1998) y también durante la mudanza
-   de 1999, pero Rosselly nace en Tamos en 2000. El embarazo de 1999 cuadra con Rosselly
-   (nace en 2000); el de 1998 no tiene ningún nacimiento narrado. ¿Es el mismo embarazo con
-   fechas aproximadas, otro embarazo, o una pérdida? Falta aclararlo.
-5. **Transición primaria → secundaria:** 6° es el ciclo 2008–09 (graduación a mediados de
-   2009) y la secundaria inicia en 2010. El curso del ITCEN dura dos años y no cabe en ese
-   hueco, salvo que empezara antes (2008, durante 6°) o se traslapara con la secundaria.
-   ¿Cuándo corrió exactamente el curso?
+4. **Embarazos de su mamá — resuelto por Adrian (2026-12-07):** el embarazo fue en 1999 (durante la mudanza); Rosselly nace en Tamos en 2000. La mención de embarazo en Oaxaca (1998) queda corregida: no hubo embarazo en 1998.
+5. **Transición primaria → secundaria — resuelto por Adrian (2026-12-07):** 6° es el ciclo 2008–09 (graduación a mediados de 2009) y la secundaria inicia en 2010. El curso del ITCEN empezó al terminar la primaria, como curso de verano (2009), y se extendió mientras iba a la secundaria (dos años, diplomados en informática).
 6. **Influenza y "Niño presidente por un Día":** el capítulo dice 2008, pero la pandemia fue
    en 2009. Se resuelve si la etiqueta (2008) es el inicio del ciclo escolar 2008–09 y el
    concurso fue en la primavera de 2009. Confirmar.
@@ -389,3 +381,13 @@ fechas y se pregunta.
   "cuando iba en 4to grado" (ciclo 2006–07), lo que apoya mover el capítulo después de 2006.
 - Pregunta 8 (muerte del abuelo Faustino): el velorio fue cuando iba en 4to grado, lo que
   estrecha la fecha al ciclo escolar 2006–07.
+
+### Respuestas confirmadas (2026-12-07)
+
+- Pregunta 1: mover el capítulo (2005) "Cultos en la palapa" antes del de (2006). Aplicado.
+- Pregunta 2: fusionar los años con dos capítulos (2003, 2008, 2012, 2024) en un solo capítulo
+  por año, marcados para revisión. Aplicado.
+- Pregunta 3: el embarazo de su mamá fue en 1999 (durante la mudanza); Rosselly nace en
+  Tamos en 2000. Corregido: no hubo embarazo en 1998.
+- Pregunta 4: el curso del ITCEN empezó al terminar la primaria, como curso de verano
+  (2009), y se extendió mientras iba a la secundaria. Aplicado en la línea de tiempo.
