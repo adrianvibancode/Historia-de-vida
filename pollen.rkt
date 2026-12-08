@@ -9,12 +9,11 @@
 
 (provide (all-defined-out))
 
-; root: envuelve todo el documento en HTML.
+; root: envuelve el contenido del documento. Pollen ya pone su propia
+; envoltura <html><head><body> al renderizar, así que root solo devuelve
+; el cuerpo (si root también emitiera <html>, el documento saldría anidado).
 (define (root . elems)
-  `(html
-    (head (meta ((charset "utf-8")))
-          (title "Autobiografía — Adrian Vibanco Rosales"))
-    (body ,@elems)))
+  `(main ,@elems))
 
 ; chapter: capítulo principal (ej. "Un nacimiento inesperado").
 (define (chapter . elems)
