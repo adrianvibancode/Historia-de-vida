@@ -17,7 +17,11 @@ que entiende su propia estructura.
 | --- | --- |
 | `Historia_de_vida.md` | Base de datos: línea de tiempo 1997–2025, personas, lugares, verificación de continuidad, preguntas pendientes y apuntes de vida. |
 | `pollen.rkt` | Definición de las etiquetas del documento. Cada etiqueta es una función de Racket. |
-| `capitulo-1997.pm` | Primer capítulo de muestra (nacimiento, 1997) escrito en Pollen. |
+| `index.html.pm` | Portada e índice anual de capítulos. |
+| `index.ptree` | Orden cronológico usado por los enlaces anterior y siguiente. |
+| `index.js` | Búsqueda y filtros interactivos del índice. |
+| `styles.css` | Estilos adaptables para la portada y los capítulos. |
+| `capitulo-1997.html.pm` | Ejemplo de capítulo escrito en Pollen. |
 
 ## Introducción a Pollen
 
@@ -83,9 +87,10 @@ texto (`◊(...)`).
 | `obra` | `◊obra{Título de una canción}` | Una obra o título. |
 | `logro` | `◊logro{Obtuve el segundo lugar}` | Un logro dentro de la narración. |
 
-Hay un archivo `capitulo-AAAA.pm` por cada año de 1997 a 2025. Para añadir información,
-edita el archivo del año correspondiente; si la fecha solo es aproximada o está en duda,
-indícalo en el texto en lugar de presentarla como confirmada.
+Hay un archivo `capitulo-AAAA.html.pm` por cada año de 1997 a 2025. Pollen los renderiza
+como páginas `.html`. Para añadir información, edita el archivo del año correspondiente;
+si la fecha solo es aproximada o está en duda, indícalo en el texto en lugar de
+presentarla como confirmada.
 
 Un evento puede combinar estos elementos sin reemplazar la voz narrativa:
 
@@ -105,9 +110,15 @@ verificar. Los capítulos están organizados de forma cronológica, uno por año
 
 ### Flujo de trabajo
 
-1. Escribe o edita los archivos `.pm`.
+1. Escribe o edita los archivos `.html.pm`.
 2. Previsualiza con el servidor de proyecto (`raco pollen start`) en el navegador.
 3. Genera la salida final con `raco pollen render`.
+
+El índice presenta los capítulos como tarjetas adaptables e incluye búsqueda semántica
+por edad, etapa de vida, personas, lugares, categorías y eventos, además de filtros por
+etapa; la interacción está en `index.js`.
+Dentro de cada capítulo, la plantilla ofrece regreso al índice y navegación al capítulo
+anterior o siguiente, ordenados en `index.ptree`.
 
 ### Por qué Pollen para este proyecto
 
