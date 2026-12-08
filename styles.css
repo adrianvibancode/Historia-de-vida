@@ -1,0 +1,129 @@
+:root {
+  color-scheme: light;
+  --ink: #242426;
+  --muted: #686870;
+  --paper: #fbfaf7;
+  --accent: #8c3d2f;
+  --line: #ddd8cf;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  background: var(--paper);
+  color: var(--ink);
+  font-family: Georgia, "Times New Roman", serif;
+  line-height: 1.72;
+}
+
+main,
+.page {
+  width: min(42rem, calc(100% - 2.5rem));
+  margin: 3rem auto 5rem;
+}
+
+.chapter {
+  margin-bottom: 3rem;
+}
+
+.chapter h1 {
+  margin: 0 0 1.5rem;
+  color: var(--accent);
+  font-size: clamp(2rem, 6vw, 3.25rem);
+  line-height: 1.08;
+}
+
+.year {
+  border-top: 1px solid var(--line);
+  padding-top: 1.25rem;
+  margin-top: 2rem;
+}
+
+.year h2 {
+  margin: 0 0 0.75rem;
+  color: var(--accent);
+  font-size: 1.25rem;
+  letter-spacing: 0.08em;
+}
+
+.note {
+  margin: 1.5rem 0;
+  padding: 0.75rem 1rem;
+  border-left: 4px solid var(--accent);
+  background: #f3efe6;
+  color: var(--muted);
+}
+
+.evento {
+  margin-bottom: 1rem;
+  padding-left: 1rem;
+  border-left: 2px solid var(--line);
+}
+
+.fecha,
+.categoria,
+.estado {
+  display: inline-block;
+  margin: 0 0.65rem 0.5rem 0;
+  color: var(--muted);
+  font-family: Arial, sans-serif;
+  font-size: 0.8rem;
+}
+
+.estado {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.persona {
+  color: var(--accent);
+}
+
+.animal {
+  font-style: italic;
+}
+
+.lugar {
+  font-style: italic;
+}
+
+.frase {
+  font-style: italic;
+  color: var(--muted);
+}
+
+.institucion {
+  font-weight: 700;
+  text-decoration-color: var(--line);
+  text-decoration-line: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 0.15em;
+}
+
+.obra {
+  color: var(--accent);
+  font-style: italic;
+}
+
+.logro {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    color-scheme: dark;
+    --ink: #eeeae1;
+    --muted: #bbb5aa;
+    --paper: #1c1b19;
+    --accent: #d98d78;
+    --line: #45413a;
+  }
+
+  .note {
+    background: #292720;
+  }
+}

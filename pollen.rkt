@@ -26,3 +26,40 @@
 ; note: nota al margen / aclaración.
 (define (note . elems)
   `(aside ((class "note")) ,@elems))
+
+; Etiquetas semánticas para eventos y entidades de la línea de vida.
+(define (evento . elems)
+  `(article ((class "evento")) ,@elems))
+
+(define (fecha iso . elems)
+  `(time ((class "fecha") (datetime ,iso)) ,@elems))
+
+(define (categoria . elems)
+  `(span ((class "categoria")) ,@elems))
+
+(define (estado tipo . elems)
+  `(span ((class "estado") (data-estado ,tipo)) ,@elems))
+
+(define (persona . elems)
+  `(strong ((class "persona")) ,@elems))
+
+(define (animal . elems)
+  `(span ((class "animal")) ,@elems))
+
+(define (lugar . elems)
+  `(span ((class "lugar")) ,@elems))
+
+(define (frase . elems)
+  `(q ((class "frase")) ,@elems))
+
+(define (institucion . elems)
+  `(span ((class "institucion")) ,@elems))
+
+(define (obra . elems)
+  `(cite ((class "obra")) ,@elems))
+
+(define (logro . elems)
+  `(strong ((class "logro")) ,@elems))
+
+(define (link href . elems)
+  `(a ((href ,href)) ,@elems))
